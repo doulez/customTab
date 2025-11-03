@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Inter 18pt';
+    src: url('./fonts/Inter18pt-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+body{
+    font-family:'Inter 18pt', sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.button__tab {
+    width: 60px;
+    height: 44px;
+    border-radius: 28px;
+    padding: 12px;
+    background-color: #E9E1FF;
+    font-size: 16px;
+    line-height: 100%;
+    color: #7949FF;
+    border: none;
+    outline: none;
+
+    transition: background 1s ease-out, border-radius 1s ease-out;
+    cursor: pointer;
+}
+
+.button__tab--active{
+    background-color: transparent;
+    border-bottom: 2px solid #7949FF;
+    border-radius: 0px;
+}
+
+.button__tab:focus {
+    background: linear-gradient(45deg, #E9E1FF, transparent);
+    border-bottom: 2px solid #7949FF;
+    border-radius: 5px 5px 0 0;
+    box-shadow: 0 0 10px rgba(121, 73, 255, 0.3);
+}
+
+.content {
+    opacity: 0;
+    visibility: hidden;
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px 0 rgba(0, 0, 0, 0.12);
+    transition: opacity 1s ease-out, visibility 1s ease-out;
+}
+
+.content--active{
+   opacity: 1;
+   visibility: visible;
+}
+
+.content__text {
+    font-size: 16px;
+    line-height: 130%;
+}
